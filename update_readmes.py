@@ -1,0 +1,237 @@
+import json
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+# Repository configuration
+
+ROOT = Path(__file__).resolve().parent
+
+GITHUB_REPO = "https://github.com/divziv/Solving-Problems"
+BRANCH = "main"
+
+PLATFORMS = {
+    "Codechef": "CodeChef",
+    "Codeforces": "Codeforces",
+    "Leetcode": "LeetCode",
+}
+
+
+# Load metadata.json
+
+def load_metadata(problem_dir):
+    metadata_file = problem_dir / "metadata.json"
+
+    if not metadata_file.exists():
+        return {}
+
+    try:
+        with metadata_file.open("r", encoding="utf-8") as file:
+            return json.load(file)
+
+    except (json.JSONDecodeError, OSError) as error:
+        print(f"Warning: Could not read {metadata_file}: {error}")
+        return {}
+
+
+# Find a matching field recursively
+
+def find_value(data, keys):
+    if isinstance(data, dict):
+        for key in keys:
+            value = data.get(key)
+
+            if value:
+                return value
+
+        for value in data.values():
+            result = find_value(value, keys)
+
+            if result:
+                return result
+
+    elif isinstance(data, list):
+        for item in data:
+            result = find_value(item, keys)
+
+            if result:
+                return result
+
+    return None
+
+
+# Get problem name
+
+def get_problem_name(folder_name, metadata):
+    name = find_value(metadata, [
+        "problem_name",
+        "problemName",
+        "title",
+        "name",
+    ])
+
+    if name:
+        return str(name)
+
+    return re.sub(
+        r"^[A-Za-z0-9]+-",
+        "",
+        folder_name
+    ).replace("-", " ")
+
+
+# Get original problem URL
+
+def get_problem_url(folder_name, platform, metadata):
+    url = find_value(metadata, [
+        "problem_url",
+        "problemUrl",
+        "problem_link",
+        "problemLink",
+        "url",
+        "link",
+    ])
+
+    if isinstance(url, str) and url.startswith(
+        ("https://", "http://")
+    ):
+        return url
+
+    if platform == "Leetcode":
+        slug = re.sub(r"^\d+-", "", folder_name).lower()
+        return f"https://leetcode.com/problems/{slug}/"
+
+    if platform == "Codechef":
+        problem_code = folder_name.split("-")[0]
+        return f"https://www.codechef.com/problems/{problem_code}"
+
+    if platform == "Codeforces":
+        match = re.match(r"^(\d+)([A-Za-z]\d*)-", folder_name)
+
+        if match:
+            contest_id, problem_index = match.groups()
+
+            return (
+                "https://codeforces.com/problemset/problem/"
+                f"{contest_id}/{problem_index}"
+            )
+
+    return None
+
+
+# Generate GitHub file URL
+
+def github_file_url(file_path):
+    relative_path = file_path.relative_to(ROOT).as_posix()
+    encoded_path = quote(relative_path, safe="/")
+
+    return f"{GITHUB_REPO}/blob/{BRANCH}/{encoded_path}"
+
+
+# Generate README for a platform
+
+def generate_readme(platform):
+    platform_dir = ROOT / platform
+    problems_dir = platform_dir / "Problems"
+    readme_file = platform_dir / "README.md"
+
+    if not problems_dir.exists():
+        print(f"Skipping {platform}: Problems directory not found.")
+        return
+
+    rows = []
+
+    problem_dirs = sorted(
+        (path for path in problems_dir.iterdir() if path.is_dir()),
+        key=lambda path: path.name.lower()
+    )
+
+    for problem_dir in problem_dirs:
+        solution_file = problem_dir / "solution.cpp"
+
+        if not solution_file.exists():
+            print(f"Skipping {problem_dir.name}: solution.cpp not found.")
+            continue
+
+        metadata = load_metadata(problem_dir)
+
+        problem_name = get_problem_name(
+            problem_dir.name,
+            metadata
+        )
+
+        problem_url = get_problem_url(
+            problem_dir.name,
+            platform,
+            metadata
+        )
+
+        solution_url = github_file_url(solution_file)
+
+        problem_link = (
+            f"[Problem]({problem_url})"
+            if problem_url
+            else "N/A"
+        )
+
+        solution_link = f"[Solution]({solution_url})"
+
+        rows.append({
+            "name": problem_name,
+            "problem_link": problem_link,
+            "solution_link": solution_link,
+        })
+
+    rows.sort(key=lambda row: row["name"].lower())
+
+    display_name = PLATFORMS[platform]
+
+    content = [
+        f"# {display_name} Problems",
+        "",
+        f"Collection of solved {display_name} problems.",
+        "",
+        f"**Total solved problems: {len(rows)}**",
+        "",
+        "| # | Problem | Problem Link | Solution |",
+        "|---:|---|---|---|",
+    ]
+
+    for index, row in enumerate(rows, start=1):
+        problem_name = row["name"].replace("|", r"\|")
+
+        content.append(
+            f"| {index} | {problem_name} "
+            f"| {row['problem_link']} "
+            f"| {row['solution_link']} |"
+        )
+
+    content.extend([
+        "",
+        "---",
+        "",
+        "*This README is automatically generated by `update_readmes.py`.*",
+        "",
+    ])
+
+    readme_file.write_text(
+        "\n".join(content),
+        encoding="utf-8"
+    )
+
+    print(f"Updated {platform}/README.md ({len(rows)} problems)")
+
+
+# Run README generation for all platforms
+
+def main():
+    print("Generating README files...\n")
+
+    for platform in PLATFORMS:
+        generate_readme(platform)
+
+    print("\nAll README files updated successfully!")
+
+
+if __name__ == "__main__":
+    main()
