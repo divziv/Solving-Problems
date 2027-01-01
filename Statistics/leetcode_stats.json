@@ -1,0 +1,44 @@
+{
+    "platform": "LeetCode",
+    "username": "DivyaHariKumar",
+    "profile_url": "https://leetcode.com/u/DivyaHariKumar/",
+    "contest": {
+        "rating": 1402,
+        "level": "Knight",
+        "global_ranking": "750,510/897,632",
+        "contests_attended": 43,
+        "top_percentage": 83.83
+    },
+    "problems": {
+        "total_solved": 808,
+        "acceptance_rate": 74.76,
+        "easy": {
+            "solved": 350,
+            "total": 983
+        },
+        "medium": {
+            "solved": 355,
+            "total": 2168
+        },
+        "hard": {
+            "solved": 103,
+            "total": 1006
+        }
+    },
+    "badges": {
+        "total": 14,
+        "earned": [
+            "365 Days Badge",
+            "500 Days Badge",
+            "Annual Badge 2026",
+            "Most Recent Badge"
+        ]
+    },
+    "submissions": {
+        "past_year": 412,
+        "attempting": 59,
+        "total_active_days": 346,
+        "maximum_streak": 78
+    },
+    "heatmap": "heatmaps.json"
+}
