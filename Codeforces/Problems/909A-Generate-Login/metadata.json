@@ -1,0 +1,25 @@
+{
+    "platform": "Codeforces",
+    "problem_id": "909A",
+    "problem_name": "Generate Login",
+    "problem_url": "https://codeforces.com/problemset/problem/909/A",
+    "contest_id": "909",
+    "problem_index": "A",
+    "difficulty": "1000",
+    "tags": [
+        "brute force",
+        "greedy",
+        "sortings"
+    ],
+    "first_submitted": "2021-10-25 15:34:51",
+    "last_submitted": "2021-10-25 15:34:51",
+    "submission_count": 1,
+    "submission_ids": [
+        "133080324"
+    ],
+    "status": "Accepted",
+    "accepted_submission_id": "133080324",
+    "language": "C++14 (GCC 6-32)",
+    "time_ms": "15",
+    "memory_kb": "1000"
+}

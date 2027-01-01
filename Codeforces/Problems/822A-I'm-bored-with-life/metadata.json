@@ -1,0 +1,30 @@
+{
+    "platform": "Codeforces",
+    "problem_id": "822A",
+    "problem_name": "I'm bored with life",
+    "problem_url": "https://codeforces.com/problemset/problem/822/A",
+    "contest_id": "822",
+    "problem_index": "A",
+    "difficulty": "800",
+    "tags": [
+        "implementation",
+        "math",
+        "number theory"
+    ],
+    "first_submitted": "2021-10-10 03:56:12",
+    "last_submitted": "2021-10-10 06:36:42",
+    "submission_count": 6,
+    "submission_ids": [
+        "131383934",
+        "131383832",
+        "131383694",
+        "131378691",
+        "131376444",
+        "131375783"
+    ],
+    "status": "Accepted",
+    "accepted_submission_id": "131383934",
+    "language": "C++14 (GCC 6-32)",
+    "time_ms": "31",
+    "memory_kb": "3600"
+}

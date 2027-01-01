@@ -1,0 +1,23 @@
+{
+    "platform": "Codeforces",
+    "problem_id": "1610A",
+    "problem_name": "Anti Light's Cell Guessing",
+    "problem_url": "https://codeforces.com/problemset/problem/1610/A",
+    "contest_id": "1610",
+    "problem_index": "A",
+    "difficulty": "900",
+    "tags": [
+        "math"
+    ],
+    "first_submitted": "2021-11-23 14:49:55",
+    "last_submitted": "2021-11-23 14:49:55",
+    "submission_count": 1,
+    "submission_ids": [
+        "136628662"
+    ],
+    "status": "Attempted",
+    "accepted_submission_id": "",
+    "language": "C++14 (GCC 6-32)",
+    "time_ms": "46",
+    "memory_kb": "0"
+}
