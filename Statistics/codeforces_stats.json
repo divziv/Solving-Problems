@@ -1,0 +1,234 @@
+{
+    "platform": "Codeforces",
+    "username": "DivyaHariKumar",
+    "profile_url": "https://codeforces.com/profile/DivyaHariKumar",
+    "profile": {
+        "rating": 427,
+        "max_rating": 868,
+        "rank": "newbie",
+        "max_rank": "newbie",
+        "contribution": 0,
+        "friend_of_count": 3,
+        "registration_time": 1633835272
+    },
+    "contest_rating_history": [
+        {
+            "contest_id": 1607,
+            "contest_name": "Codeforces Round 753 (Div. 3)",
+            "rank": 13190,
+            "old_rating": 0,
+            "new_rating": 350,
+            "rating_change": 350,
+            "date": "2021-11-02T22:05:00"
+        },
+        {
+            "contest_id": 1610,
+            "contest_name": "Codeforces Global Round 17",
+            "rank": 7286,
+            "old_rating": 350,
+            "new_rating": 574,
+            "rating_change": 224,
+            "date": "2021-11-23T23:05:00"
+        },
+        {
+            "contest_id": 1611,
+            "contest_name": "Codeforces Round 756 (Div. 3)",
+            "rank": 12998,
+            "old_rating": 574,
+            "new_rating": 710,
+            "rating_change": 136,
+            "date": "2021-11-25T22:20:00"
+        },
+        {
+            "contest_id": 1613,
+            "contest_name": "Educational Codeforces Round 118 (Rated for Div. 2)",
+            "rank": 9077,
+            "old_rating": 710,
+            "new_rating": 754,
+            "rating_change": 44,
+            "date": "2021-12-01T22:05:00"
+        },
+        {
+            "contest_id": 1618,
+            "contest_name": "Codeforces Round 760 (Div. 3)",
+            "rank": 12424,
+            "old_rating": 754,
+            "new_rating": 782,
+            "rating_change": 28,
+            "date": "2021-12-14T22:20:00"
+        },
+        {
+            "contest_id": 1619,
+            "contest_name": "Codeforces Round 762 (Div. 3)",
+            "rank": 14624,
+            "old_rating": 782,
+            "new_rating": 723,
+            "rating_change": -59,
+            "date": "2021-12-20T22:20:00"
+        },
+        {
+            "contest_id": 1622,
+            "contest_name": "Educational Codeforces Round 120 (Rated for Div. 2)",
+            "rank": 10457,
+            "old_rating": 723,
+            "new_rating": 771,
+            "rating_change": 48,
+            "date": "2021-12-27T22:05:00"
+        },
+        {
+            "contest_id": 1624,
+            "contest_name": "Codeforces Round 764 (Div. 3)",
+            "rank": 17331,
+            "old_rating": 771,
+            "new_rating": 717,
+            "rating_change": -54,
+            "date": "2022-01-10T22:20:00"
+        },
+        {
+            "contest_id": 1674,
+            "contest_name": "Codeforces Round 786 (Div. 3)",
+            "rank": 11790,
+            "old_rating": 717,
+            "new_rating": 681,
+            "rating_change": -36,
+            "date": "2022-05-02T22:05:00"
+        },
+        {
+            "contest_id": 1675,
+            "contest_name": "Codeforces Round 787 (Div. 3)",
+            "rank": 8991,
+            "old_rating": 681,
+            "new_rating": 753,
+            "rating_change": 72,
+            "date": "2022-05-05T22:20:00"
+        },
+        {
+            "contest_id": 1681,
+            "contest_name": "Educational Codeforces Round 129 (Rated for Div. 2)",
+            "rank": 11883,
+            "old_rating": 753,
+            "new_rating": 709,
+            "rating_change": -44,
+            "date": "2022-05-23T22:05:00"
+        },
+        {
+            "contest_id": 1692,
+            "contest_name": "Codeforces Round 799 (Div. 4)",
+            "rank": 16052,
+            "old_rating": 709,
+            "new_rating": 685,
+            "rating_change": -24,
+            "date": "2022-06-14T22:20:00"
+        },
+        {
+            "contest_id": 1703,
+            "contest_name": "Codeforces Round 806 (Div. 4)",
+            "rank": 11103,
+            "old_rating": 685,
+            "new_rating": 745,
+            "rating_change": 60,
+            "date": "2022-07-12T22:20:00"
+        },
+        {
+            "contest_id": 1742,
+            "contest_name": "Codeforces Round 827 (Div. 4)",
+            "rank": 8013,
+            "old_rating": 745,
+            "new_rating": 838,
+            "rating_change": 93,
+            "date": "2022-10-13T22:30:00"
+        },
+        {
+            "contest_id": 1747,
+            "contest_name": "Codeforces Round 832 (Div. 2)",
+            "rank": 12456,
+            "old_rating": 838,
+            "new_rating": 738,
+            "rating_change": -100,
+            "date": "2022-11-04T22:05:00"
+        },
+        {
+            "contest_id": 1760,
+            "contest_name": "Codeforces Round 835 (Div. 4)",
+            "rank": 8393,
+            "old_rating": 738,
+            "new_rating": 816,
+            "rating_change": 78,
+            "date": "2022-11-21T22:30:00"
+        },
+        {
+            "contest_id": 1731,
+            "contest_name": "Codeforces Round 841 (Div. 2) and Divide by Zero 2022",
+            "rank": 8340,
+            "old_rating": 816,
+            "new_rating": 868,
+            "rating_change": 52,
+            "date": "2022-12-27T22:05:00"
+        },
+        {
+            "contest_id": 1779,
+            "contest_name": "Hello 2023",
+            "rank": 13161,
+            "old_rating": 868,
+            "new_rating": 850,
+            "rating_change": -18,
+            "date": "2023-01-03T22:35:00"
+        },
+        {
+            "contest_id": 1790,
+            "contest_name": "Codeforces Round 847 (Div. 3)",
+            "rank": 13647,
+            "old_rating": 850,
+            "new_rating": 828,
+            "rating_change": -22,
+            "date": "2023-01-27T22:20:00"
+        },
+        {
+            "contest_id": 1778,
+            "contest_name": "Codeforces Round 848 (Div. 2)",
+            "rank": 13524,
+            "old_rating": 828,
+            "new_rating": 729,
+            "rating_change": -99,
+            "date": "2023-02-01T22:05:00"
+        },
+        {
+            "contest_id": 2057,
+            "contest_name": "Hello 2025",
+            "rank": 15496,
+            "old_rating": 729,
+            "new_rating": 638,
+            "rating_change": -91,
+            "date": "2025-01-04T22:35:00"
+        },
+        {
+            "contest_id": 2063,
+            "contest_name": "Codeforces Round 1000 (Div. 2)",
+            "rank": 16002,
+            "old_rating": 638,
+            "new_rating": 550,
+            "rating_change": -88,
+            "date": "2025-01-22T19:35:00"
+        },
+        {
+            "contest_id": 2119,
+            "contest_name": "Codeforces Round 1035 (Div. 2)",
+            "rank": 14066,
+            "old_rating": 550,
+            "new_rating": 474,
+            "rating_change": -76,
+            "date": "2025-07-05T22:05:00"
+        },
+        {
+            "contest_id": 2162,
+            "contest_name": "Codeforces Round 1059 (Div. 3)",
+            "rank": 22389,
+            "old_rating": 474,
+            "new_rating": 427,
+            "rating_change": -47,
+            "date": "2025-10-17T22:20:00"
+        }
+    ],
+    "api_status": "Success",
+    "contests_participated": 24
+}
