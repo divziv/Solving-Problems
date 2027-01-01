@@ -1,0 +1,26 @@
+{
+    "platform": "Codeforces",
+    "problem_id": "281A",
+    "problem_name": "Word Capitalization",
+    "problem_url": "https://codeforces.com/problemset/problem/281/A",
+    "contest_id": "281",
+    "problem_index": "A",
+    "difficulty": "800",
+    "tags": [
+        "implementation",
+        "strings"
+    ],
+    "first_submitted": "2021-10-21 08:53:42",
+    "last_submitted": "2021-12-12 05:40:44",
+    "submission_count": 3,
+    "submission_ids": [
+        "138829600",
+        "132595099",
+        "132594926"
+    ],
+    "status": "Accepted",
+    "accepted_submission_id": "138829600",
+    "language": "C++14 (GCC 6-32)",
+    "time_ms": "62",
+    "memory_kb": "0"
+}

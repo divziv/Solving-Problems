@@ -1,0 +1,26 @@
+{
+    "platform": "Codeforces",
+    "problem_id": "318A",
+    "problem_name": "Even Odds",
+    "problem_url": "https://codeforces.com/problemset/problem/318/A",
+    "contest_id": "318",
+    "problem_index": "A",
+    "difficulty": "900",
+    "tags": [
+        "math"
+    ],
+    "first_submitted": "2021-10-11 05:22:55",
+    "last_submitted": "2021-10-11 06:08:09",
+    "submission_count": 4,
+    "submission_ids": [
+        "131519598",
+        "131517842",
+        "131517748",
+        "131516466"
+    ],
+    "status": "Accepted",
+    "accepted_submission_id": "131519598",
+    "language": "C++14 (GCC 6-32)",
+    "time_ms": "62",
+    "memory_kb": "3600"
+}
