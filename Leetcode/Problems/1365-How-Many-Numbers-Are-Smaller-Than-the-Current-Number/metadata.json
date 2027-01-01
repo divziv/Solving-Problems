@@ -1,0 +1,17 @@
+{
+    "platform": "LeetCode",
+    "problem_id": "1365",
+    "problem_name": "How Many Numbers Are Smaller Than the Current Number",
+    "problem_url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+    "problem_slug": "how-many-numbers-are-smaller-than-the-current-number",
+    "difficulty": "Easy",
+    "tags": [
+        "Array",
+        "Counting Sort",
+        "Hash Table",
+        "Sorting"
+    ],
+    "tag_count": 4,
+    "last_submitted": "2021-12-11T12:02:09+00:00",
+    "status": "Solved"
+}

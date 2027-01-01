@@ -1,0 +1,15 @@
+{
+    "platform": "LeetCode",
+    "problem_id": "1672",
+    "problem_name": "Richest Customer Wealth",
+    "problem_url": "https://leetcode.com/problems/richest-customer-wealth/",
+    "problem_slug": "richest-customer-wealth",
+    "difficulty": "Easy",
+    "tags": [
+        "Array",
+        "Matrix"
+    ],
+    "tag_count": 2,
+    "last_submitted": "2021-12-08T15:49:08+00:00",
+    "status": "Solved"
+}

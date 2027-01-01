@@ -1,0 +1,15 @@
+{
+    "platform": "LeetCode",
+    "problem_id": "1480",
+    "problem_name": "Running Sum of 1d Array",
+    "problem_url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+    "problem_slug": "running-sum-of-1d-array",
+    "difficulty": "Easy",
+    "tags": [
+        "Array",
+        "Prefix Sum"
+    ],
+    "tag_count": 2,
+    "last_submitted": "2021-12-09T06:03:28+00:00",
+    "status": "Solved"
+}

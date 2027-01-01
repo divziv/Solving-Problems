@@ -1,0 +1,15 @@
+{
+    "platform": "LeetCode",
+    "problem_id": "1929",
+    "problem_name": "Concatenation of Array",
+    "problem_url": "https://leetcode.com/problems/concatenation-of-array/",
+    "problem_slug": "concatenation-of-array",
+    "difficulty": "Easy",
+    "tags": [
+        "Array",
+        "Simulation"
+    ],
+    "tag_count": 2,
+    "last_submitted": "2021-12-09T07:25:49+00:00",
+    "status": "Solved"
+}

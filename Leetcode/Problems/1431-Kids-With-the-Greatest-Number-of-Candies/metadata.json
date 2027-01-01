@@ -1,0 +1,14 @@
+{
+    "platform": "LeetCode",
+    "problem_id": "1431",
+    "problem_name": "Kids With the Greatest Number of Candies",
+    "problem_url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+    "problem_slug": "kids-with-the-greatest-number-of-candies",
+    "difficulty": "Easy",
+    "tags": [
+        "Array"
+    ],
+    "tag_count": 1,
+    "last_submitted": "2021-12-09T07:22:01+00:00",
+    "status": "Solved"
+}

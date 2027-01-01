@@ -1,0 +1,15 @@
+{
+    "platform": "LeetCode",
+    "problem_id": "1572",
+    "problem_name": "Matrix Diagonal Sum",
+    "problem_url": "https://leetcode.com/problems/matrix-diagonal-sum/",
+    "problem_slug": "matrix-diagonal-sum",
+    "difficulty": "Easy",
+    "tags": [
+        "Array",
+        "Matrix"
+    ],
+    "tag_count": 2,
+    "last_submitted": "2021-12-08T15:44:07+00:00",
+    "status": "Solved"
+}
