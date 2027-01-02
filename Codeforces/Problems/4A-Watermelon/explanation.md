@@ -2,37 +2,43 @@
 
 ## Problem Understanding
 
-Explain the problem in your own words.
+The problem focuses on dividing the weight of the watermelon in two parts, each weighing even number of kilos. 
+The two parts may or may not be equal, but have to be positive.
+The task is to determie whether the division of weight, given these conditions, is possible.
 
 ## Key Observation
 
-What is the main observation?
+The main observation is that the weight must be even and greater than two.
 
 ## Approach
 
-Explain your approach step by step.
+1. Read the input - watermelon weight _w_.
+2. Check whether the weight is greater than 2.
+3. Check whether the weight is even/divisible by 2.
+4. If both conditions (2) and (3) are satisfied, then print YES.
+5. Else, print NO.
 
 ## Dry Run
 
-Walk through an example.
+Example 1:
+    w = 8
+    w > 2 is True
+    w % 2 == 0 is True
+    Since both of the conditions are satisified, the weight can be divided into two parts, weighing even number of kilos.
 
-## Code Explanation
+    Valid division: 2 + 6, 4 + 4
 
-Explain the important parts of your implementation.
+Example 2:
+    w = 2
+    w > 2 is False
+    w % 2 == 0 is True
+    Since both of the conditions are not satisified, it is not possible.
 
 ## Complexity Analysis
 
-- Time Complexity:
-- Space Complexity:
+- Time Complexity: O(1)
+- Space Complexity: O(1)
 
 ## Edge Cases
 
-- 
-
-## What I Learned
-
-- 
-
-## Revision Notes
-
-- 
+Weights w = 1, w = 2
