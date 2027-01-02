@@ -155,14 +155,6 @@ Explain the important parts of your implementation.
             ],
             "first_submitted": problem["first_submitted"],
             "last_submitted": problem["last_submitted"],
-            "submission_count": int(
-                problem["submission_count"] or 0
-            ),
-            "submission_ids": [
-                item.strip()
-                for item in problem["submission_ids"].split(";")
-                if item.strip()
-            ],
             "status": problem["status"],
             "accepted_submission_id": problem[
                 "accepted_submission_id"

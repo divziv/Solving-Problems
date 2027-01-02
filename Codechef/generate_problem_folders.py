@@ -200,14 +200,7 @@ Explain the important parts of your implementation.
             "tag_count": int(
                 problem.get("tag_count") or 0
             ),
-            "last_submitted": problem.get(
-                "last_submitted", ""
-            ),
-            "submission_count": int(
-                problem.get("submission_count") or 0
-            ),
             "status": problem.get("status", "Solved"),
-            "language": problem.get("language", "Unknown")
         }
 
         metadata_path.write_text(
